@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <title>hosting</title>
+
+    <!-- JetBrains Mono font -->
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;700&display=swap" rel="stylesheet">
+
+    <style>
+        html, body {
+            overflow-x: hidden;
+        }
+
+        body {
+            font-family: "JetBrains Mono", Consolas, "Courier New", monospace;
+            background-color: #0b0c10;
+            color: #c5c6c7;
+            margin: 0;
+            padding: 0;
+        }
+
+        .wrapper {
+            max-width: 900px;
+            margin: 40px auto;
+            padding: 20px;
+        }
+
+        .center {
+            display: flex;
+            justify-content: center;
+            width: 100%;
+            overflow-x: hidden;
+        }
+
+        pre {
+            font-size: 11px;
+            line-height: 1.1;
+            color: #66fcf1;
+            white-space: pre;
+            margin: 0;
+            font-family: "JetBrains Mono", Consolas, monospace;
+        }
+
+        h1 {
+            margin-top: 30px;
+            font-family: "JetBrains Mono", Arial, sans-serif;
+            color: #66fcf1;
+            text-align: center;
+        }
+
+        /* tlačítka – desktop: vedle sebe */
+        .buttons {
+            margin-top: 35px;
+            display: flex;
+            flex-direction: row;
+            gap: 15px;
+            justify-content: center;
+        }
+
+        .buttons a {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            padding: 14px 32px;
+            border-radius: 6px;
+            font-size: 18px;
+            text-decoration: none;
+            min-width: 220px;
+            justify-content: center;
+            transition: 0.2s;
+        }
+
+        .buttons a img {
+            width: 26px;
+            height: 26px;
+            transition: 0.2s;
+        }
+
+        /* Hover efekty */
+        .buttons a:hover {
+            filter: brightness(1.10);
+        }
+
+        .buttons a:hover img {
+            transform: scale(1.12);
+        }
+
+        /* TeamSpeak 3 – starší modrá */
+        .ts3 {
+            background-color: #1C9EFF;
+            color: #0b0c10;
+        }
+
+        /* TeamSpeak 6 – tmavá modrá */
+        .ts6 {
+            background-color: #0E3C6E;
+            color: #ffffff;
+        }
+
+        /* Discord – oficiální barva */
+        .discord {
+            background-color: #5865F2;
+            color: #ffffff;
+        }
+
+        /* mobilní režim – tlačítka pod sebou */
+        @media (max-width: 600px) {
+            .buttons {
+                flex-direction: column;
+                gap: 12px;
+            }
+        }
+
+        .footer {
+            margin-top: 50px;
+            font-size: 12px;
+            color: #555;
+            font-family: "JetBrains Mono", monospace;
+            text-align: center;
+        }
+
+        .footer a {
+            color: #777;
+            text-decoration: none;
+        }
+
+        .footer a:hover {
+            color: #999;
+        }
+
+        .soon {
+            color: #777;
+        }
+
+        .soon:hover {
+            color: #999;
+        }
+    </style>
+</head>
+<body>
+
+<div class="wrapper">
+
+<div class="center">
+<pre>
+██████╗ ██╗████████╗ ██████╗ ██████╗ ██████╗ ███████╗
+██╔══██╗██║╚══██╔══╝██╔════╝██╔═══██╗██╔══██╗██╔════╝
+██████╔╝██║   ██║   ██║     ██║   ██║██████╔╝█████╗  
+██╔══██╗██║   ██║   ██║     ██║   ██║██╔══██╗██╔══╝  
+██████╔╝██║   ██║   ╚██████╗╚██████╔╝██║  ██║███████╗
+╚═════╝ ╚═╝   ╚═╝    ╚═════╝ ╚═════╝ ╚═╝  ╚═╝╚══════╝
+</pre>
+</div>
+
+<h1>TeamSpeak Hosting</h1>
+
+<div class="buttons">
+
+    <!-- TeamSpeak 3 -->
+    <a class="ts3" href="ts3server://ts3.bitcore.cz">
+        <img src="ico/ts3.png" alt="TS3">
+        TeamSpeak 3
+    </a>
+
+    <!-- TeamSpeak 6 -->
+    <a class="ts6" href="teamspeak://ts6.bitcore.cz?port=9988">
+        <img src="ico/ts6.svg" alt="TS6">
+        TeamSpeak 6‑beta
+    </a>
+
+    <!-- Discord -->
+    <a class="discord" href="https://discord.gg/vkQXVPZ">
+        <img src="ico/dsc.svg" alt="Discord">
+        Discord
+    </a>
+
+</div>
+
+<div class="footer">
+    <a href="https://pokorak.cz" target="_blank">Aleš</a>@Bitcore.cz:~$ sudo install-bitcore-server --enable-services <strike>--fast</strike> <span class="soon">--soon™</span>
+</div>
+
+</div>
+
+</body>
+</html>
